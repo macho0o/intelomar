@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>intelomar — Your free public profile finder</title>
+    <meta name="description" content="A free, personal tool for opening public profile pages by username." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="intelomar home">
+          <span class="brand-mark" aria-hidden="true">i</span>
+          <span>intelomar</span>
+        </a>
+        <div class="nav-links">
+          <a class="nav-link" href="#lookup">Profile finder</a>
+          <a class="nav-link" href="#privacy">Privacy</a>
+        </div>
+        <div class="nav-actions">
+          <span class="free-badge">Free · no account</span>
+        </div>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero shell" id="lookup">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span>YOUR PERSONAL PROFILE FINDER</span>
+          </div>
+          <h1>Find your public profiles. <span>One username at a time.</span></h1>
+          <p class="subtitle">Open public profile pages for a username across popular social platforms. Free to use, with no account or subscription.</p>
+          <ul class="benefits">
+            <li><span>✓</span>Shortcuts to public profile pages</li>
+            <li><span>✓</span>No email harvesting or private data</li>
+            <li><span>✓</span>No paid plan, sign-up, or tracking account</li>
+          </ul>
+          <a class="primary-button" href="#lookup-form">Try it free <span>→</span></a>
+          <p class="privacy-note" id="privacy"><strong>Privacy first.</strong> Searches are built as links in your browser. intelomar does not verify who owns a profile or reveal private email addresses.</p>
+        </div>
+
+        <div class="lookup-column">
+          <form class="lookup-form" id="lookup-form">
+            <input id="lookup-input" type="text" placeholder="Enter a username, e.g. octocat" aria-label="Username" autocomplete="off" spellcheck="false" maxlength="64" />
+            <button type="submit" aria-label="Find public profiles">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+            </button>
+          </form>
+
+          <div class="demo-card">
+            <div class="results-heading">
+              <div>
+                <span class="label">PUBLIC PROFILE SHORTCUTS</span>
+                <h2 id="results-title">Start with a username</h2>
+              </div>
+              <span class="free-badge">FREE</span>
+            </div>
+            <p class="results-help" id="results-help">We’ll create links you can open and check yourself. Public Snapchat search opens Google and shares the username only if you click it. Matches are not identity-verified.</p>
+            <div class="profile-results" id="profile-results" aria-live="polite">
+              <div class="empty-state">
+                <span class="search-icon">⌕</span>
+                <strong>Public profiles, in one place</strong>
+                <span>Enter a username above to create profile links.</span>
+              </div>
+            </div>
+            <div class="results-foot"><span class="privacy-shield">◆</span> No private email addresses are searched or displayed.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#lookup">Profile finder</a><a href="#privacy">Privacy</a>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
