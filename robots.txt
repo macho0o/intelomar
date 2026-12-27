@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://macho0o.github.io/intelomar/sitemap.xml
